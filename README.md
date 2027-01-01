@@ -49,7 +49,7 @@ CPU-Scheduling-Algorithm-Simulator-/
 Requires **Python 3.7+**, no external dependencies.
 
 ```bash
-git clone [https://github.com/krhrishabh14/CPU-Scheduling-Algorithm-Simulator-.git](https://github.com/krhrishabh14/CPU-Scheduling-Algorithm-Simulator-.git)
+git clone https://github.com/krhrishabh14/CPU-Scheduling-Algorithm-Simulator-.git
 cd CPU-Scheduling-Algorithm-Simulator-
 python Scheduler.py --list
 
