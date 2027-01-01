@@ -185,7 +185,3 @@ Summary:
 ## License
 
 This project is open-source and licensed under the **MIT License** — free to use, modify, and distribute.
-
-```
-
-```

@@ -28,15 +28,15 @@ import sys
 from pathlib import Path
 
 # Local package imports (see algorithms/ and utils/)
-from algorithms.fcfs import fcfs
-from algorithms.sjf import sjf
-from algorithms.priority import priority_scheduling
-from algorithms.round_robin import round_robin
-from algorithms.mlq import mlq
-from algorithms.mlfq import mlfq
+from fcfs import fcfs
+from sjf import sjf
+from priority import priority_scheduling
+from round_robin import round_robin
+from mlq import mlq
+from mlfq import mlfq
 
-from utils.gantt_chart import render_gantt_chart
-from utils.metrics import calculate_metrics, print_metrics_table, print_summary
+from gantt_chart import render_gantt_chart
+from metrics import calculate_metrics, print_metrics_table, print_summary
 
 
 # --------------------------------------------------------------------------- #
